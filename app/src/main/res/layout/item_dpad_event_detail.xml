@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- one detail of an event: a dimmed icon, the text, under it an optional dimmed second line -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="top"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/dpad_list_row_padding_horizontal"
+    android:paddingTop="@dimen/medium_margin"
+    android:paddingEnd="@dimen/dpad_list_row_padding_horizontal"
+    android:paddingBottom="@dimen/medium_margin">
+
+    <ImageView
+        android:id="@+id/event_detail_icon"
+        android:layout_width="@dimen/dpad_add_row_icon_size"
+        android:layout_height="@dimen/dpad_add_row_icon_size"
+        android:layout_marginEnd="@dimen/medium_margin"
+        android:alpha="0.6"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <org.fossify.commons.views.MyTextView
+            android:id="@+id/event_detail_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <org.fossify.commons.views.MyTextView
+            android:id="@+id/event_detail_subtext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:alpha="0.6"
+            android:visibility="gone" />
+    </LinearLayout>
+</LinearLayout>

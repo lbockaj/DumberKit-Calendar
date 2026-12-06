@@ -1,0 +1,12 @@
+A calendar made for keypad phones – the Qin F21, Dumber Mini, Doov R77 Pro and other small Android phones with a D-pad and a T9 keypad. It shows the phone's own calendars and saves new events into them, everything works with the keys alone.
+
+<ul>
+<li><b>The upcoming events, day by day</b> – Today, Tomorrow, then the dates, with "+ New event" first.</li>
+<li><b>A month for the arrows</b> – the selected day moves with the keys, its events are shown under the month, OK opens the day.</li>
+<li><b>Events for reading</b> – when, how often, reminders, place and description; OK edits, the Menu key shows the actions.</li>
+<li><b>Dates and times with the number keys</b> – columns that change with the arrows or by typing, 0930 sets 09:30.</li>
+<li><b>The phone's calendars</b> – all of them are shown, new events go into them, other apps and synced accounts see them too.</li>
+<li><b>Keys everywhere</b> – * goes to a date, # to today, holding OK shows an event's actions, touch is off unless allowed.</li>
+</ul>
+
+Built on Fossify Calendar (GPL-3.0): repeating events, reminders, CalDAV sync, holidays, contact birthdays, .ics import and export and over 50 languages.

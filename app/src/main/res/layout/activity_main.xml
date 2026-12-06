@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DumberKit: one screen for the keys. Top bar (title, new event, month / list, search, menu) over the events: the upcoming
+  events split by days, a month with the selected day's events under it, one day, search results.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/calendar_coordinator"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/main_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/dpad_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dpad_toolbar_height"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/dpad_toolbar_padding"
+            android:paddingEnd="@dimen/dpad_toolbar_padding">
+
+            <TextView
+                android:id="@+id/dpad_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:focusable="false"
+                android:maxLines="1"
+                android:paddingStart="@dimen/small_margin"
+                android:paddingEnd="@dimen/small_margin"
+                android:text="@string/app_launcher_name"
+                android:textSize="@dimen/dpad_title_text_size"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/dpad_new_event"
+                style="@style/DpadToolbarButton"
+                android:contentDescription="@string/new_event"
+                android:nextFocusLeft="@+id/dpad_more"
+                android:nextFocusRight="@+id/dpad_view_toggle"
+                android:src="@drawable/ic_plus_vector" />
+
+            <ImageButton
+                android:id="@+id/dpad_view_toggle"
+                style="@style/DpadToolbarButton"
+                android:contentDescription="@string/dpad_show_month"
+                android:nextFocusLeft="@+id/dpad_new_event"
+                android:nextFocusRight="@+id/dpad_search"
+                android:src="@drawable/ic_dpad_month" />
+
+            <ImageButton
+                android:id="@+id/dpad_search"
+                style="@style/DpadToolbarButton"
+                android:contentDescription="@string/search"
+                android:nextFocusLeft="@+id/dpad_view_toggle"
+                android:nextFocusRight="@+id/dpad_more"
+                android:src="@drawable/ic_search_vector" />
+
+            <ImageButton
+                android:id="@+id/dpad_more"
+                style="@style/DpadToolbarButton"
+                android:contentDescription="@string/more_info"
+                android:nextFocusLeft="@+id/dpad_search"
+                android:nextFocusRight="@+id/dpad_new_event"
+                android:src="@drawable/ic_three_dots_vector" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/dpad_search_bar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dpad_toolbar_height"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/dpad_toolbar_padding"
+            android:paddingEnd="@dimen/dpad_toolbar_padding"
+            android:visibility="gone">
+
+            <ImageButton
+                android:id="@+id/dpad_search_close"
+                style="@style/DpadToolbarButton"
+                android:contentDescription="@string/back"
+                android:nextFocusRight="@+id/dpad_search_input"
+                android:src="@drawable/ic_arrow_left_vector" />
+
+            <EditText
+                android:id="@+id/dpad_search_input"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@null"
+                android:hint="@string/search"
+                android:imeOptions="flagNoExtractUi|actionSearch"
+                android:inputType="text|textNoSuggestions"
+                android:maxLines="1"
+                android:nextFocusLeft="@+id/dpad_search_close"
+                android:paddingStart="@dimen/small_margin"
+                android:paddingEnd="@dimen/small_margin"
+                android:singleLine="true"
+                android:textSize="@dimen/dpad_search_text_size" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/main_holder"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- the upcoming events, a day or the search results -->
+        <org.fossify.commons.views.MyRecyclerView
+            android:id="@+id/dpad_events_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:descendantFocusability="afterDescendants"
+            android:overScrollMode="ifContentScrolls"
+            android:scrollbars="none"
+            app:layoutManager="org.fossify.commons.views.MyLinearLayoutManager" />
+
+        <!-- when there's nothing to show -->
+        <org.fossify.commons.views.MyTextView
+            android:id="@+id/dpad_no_events"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dpad_no_events_margin_top"
+            android:alpha="0.6"
+            android:gravity="center"
+            android:paddingStart="@dimen/activity_margin"
+            android:paddingEnd="@dimen/activity_margin"
+            android:text="@string/no_upcoming_events"
+            android:visibility="gone" />
+
+        <!-- a month: the grid, under it the selected day and its events -->
+        <LinearLayout
+            android:id="@+id/dpad_month_holder"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <org.fossify.calendar.views.DpadMonthView
+                android:id="@+id/dpad_month"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/small_margin"
+                android:paddingEnd="@dimen/small_margin" />
+
+            <View
+                android:id="@+id/dpad_month_divider"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="@dimen/small_margin" />
+
+            <org.fossify.commons.views.MyTextView
+                android:id="@+id/dpad_month_day_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingStart="@dimen/dpad_list_row_padding_horizontal"
+                android:paddingTop="@dimen/small_margin"
+                android:paddingEnd="@dimen/dpad_list_row_padding_horizontal"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/dpad_month_day_events"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/dpad_list_row_padding_horizontal"
+                android:paddingEnd="@dimen/dpad_list_row_padding_horizontal" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

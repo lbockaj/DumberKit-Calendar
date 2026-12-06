@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the launcher icon for Android 13+ themed icons, the same calendar page -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.43"
+        android:scaleY="0.43">
+        <path
+            android:fillColor="#ffffff"
+            android:fillType="evenOdd"
+            android:pathData="M104,80H408A72,72 0 0 1 480,152V408A72,72 0 0 1 408,480H104A72,72 0 0 1 32,408V152A72,72 0 0 1 104,80ZM84,176H428A12,12 0 0 1 440,188V188A12,12 0 0 1 428,200H84A12,12 0 0 1 72,188V188A12,12 0 0 1 84,176ZM98,240H150A18,18 0 0 1 168,258V306A18,18 0 0 1 150,324H98A18,18 0 0 1 80,306V258A18,18 0 0 1 98,240ZM230,240H282A18,18 0 0 1 300,258V306A18,18 0 0 1 282,324H230A18,18 0 0 1 212,306V258A18,18 0 0 1 230,240ZM362,240H414A18,18 0 0 1 432,258V306A18,18 0 0 1 414,324H362A18,18 0 0 1 344,306V258A18,18 0 0 1 362,240ZM98,364H150A18,18 0 0 1 168,382V430A18,18 0 0 1 150,448H98A18,18 0 0 1 80,430V382A18,18 0 0 1 98,364ZM230,364H282A18,18 0 0 1 300,382V430A18,18 0 0 1 282,448H230A18,18 0 0 1 212,430V382A18,18 0 0 1 230,364ZM362,364H414A18,18 0 0 1 432,382V430A18,18 0 0 1 414,448H362A18,18 0 0 1 344,430V382A18,18 0 0 1 362,364ZM108,80H196V108A36,36 0 0 1 160,144H144A36,36 0 0 1 108,108ZM316,80H404V108A36,36 0 0 1 368,144H352A36,36 0 0 1 316,108Z" />
+        <path
+            android:fillColor="#ffffff"
+            android:pathData="M152,24H152A28,28 0 0 1 180,52V100A28,28 0 0 1 152,128H152A28,28 0 0 1 124,100V52A28,28 0 0 1 152,24ZM360,24H360A28,28 0 0 1 388,52V100A28,28 0 0 1 360,128H360A28,28 0 0 1 332,100V52A28,28 0 0 1 360,24Z" />
+    </group>
+</vector>

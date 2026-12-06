@@ -1,0 +1,1 @@
+First release: the upcoming events day by day, a month for the arrows, events for reading, dates and times typed with the number keys, the phone's calendars by default, and a teal calendar icon in the DumberKit style.

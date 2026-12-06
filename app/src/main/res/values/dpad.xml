@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="dpad_touch_blocker" type="id" />
+    <item name="dpad_focus_prepared" type="id" />
+    <item name="dpad_security_prepared" type="id" />
+    <item name="dpad_frame_widened" type="id" />
+    <item name="dpad_done" type="id" />
+    <item name="dpad_new_note" type="id" />
+    <!-- Compact sizes for small keypad phone screens (~480x640) -->
+    <dimen name="dpad_toolbar_height">40dp</dimen>
+    <dimen name="dpad_title_text_size">16sp</dimen>
+    <color name="dpad_save_green">#43A047</color>
+    <color name="dpad_cancel_red">#E53935</color>
+    <dimen name="dpad_settings_row_height">52dp</dimen>
+    <dimen name="dpad_settings_row_padding">10dp</dimen>
+    <dimen name="dpad_settings_section_padding">14dp</dimen>
+    <dimen name="dpad_about_key_width">104dp</dimen>
+    <dimen name="dpad_colorpicker_size">150dp</dimen>
+    <dimen name="dpad_colorpicker_size_with_padding">160dp</dimen>
+    <dimen name="dpad_detail_row_height">44dp</dimen>
+    <dimen name="dpad_add_row_height">40dp</dimen>
+    <dimen name="dpad_add_row_icon_size">20dp</dimen>
+    <dimen name="dpad_note_type_icon_size">20dp</dimen>
+    <dimen name="dpad_list_row_padding_horizontal">14dp</dimen>
+    <dimen name="dpad_list_row_padding_vertical">5dp</dimen>
+    <!-- event rows: a small dot in the calendar's color, the titles after it -->
+    <dimen name="dpad_event_dot_size">10dp</dimen>
+    <dimen name="dpad_event_dot_margin">5dp</dimen>
+    <dimen name="dpad_event_dot_margin_end">13dp</dimen>
+    <dimen name="dpad_event_icon_size">16dp</dimen>
+    <dimen name="dpad_month_event_dot_size">8dp</dimen>
+    <!-- "nothing to show" in an empty list -->
+    <dimen name="dpad_no_events_margin_top">24dp</dimen>
+    <!-- the focus frame in the event form, around the text of a row -->
+    <dimen name="dpad_form_frame_padding">8dp</dimen>
+    <!-- rows of the event form: denser than Fossify's touch rows -->
+    <dimen name="dpad_form_row_padding_vertical">8dp</dimen>
+    <dimen name="dpad_form_field_gap">8dp</dimen>
+    <!-- keypad number columns (date, time) -->
+    <dimen name="dpad_picker_text_size">26sp</dimen>
+    <!-- the checkbox has its own inner margin: its box lines up with the other rows' text -->
+    <dimen name="dpad_task_row_padding_start">10dp</dimen>
+    <dimen name="dpad_pin_field_width">160dp</dimen>
+    <dimen name="dpad_detail_icon_size">24dp</dimen>
+    <dimen name="dpad_detail_text_size">16sp</dimen>
+    <dimen name="dpad_toolbar_padding">4dp</dimen>
+    <dimen name="dpad_toolbar_button_width">40dp</dimen>
+    <dimen name="dpad_search_text_size">15sp</dimen>
+    <dimen name="dpad_letter_cell_height">34dp</dimen>
+
+    <!-- popup menus: AndroidX PopupMenu reads popupMenuStyle (not android:popupMenuStyle like Commons' styles) -->
+    <style name="DpadPopupOverlay.Light" parent="ThemeOverlay.Material3.Light">
+        <item name="popupMenuStyle">@style/DpadPopupMenu.Light</item>
+        <item name="android:popupMenuStyle">@style/DpadPopupMenu.Light</item>
+        <item name="android:textColorPrimary">@color/theme_light_text_color</item>
+        <item name="android:textColor">@color/theme_light_text_color</item>
+    </style>
+
+    <style name="DpadPopupMenu.Light" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/top_popup_menu_bg_light</item>
+        <item name="android:popupElevation">@dimen/popup_menu_elevation</item>
+    </style>
+
+    <style name="DpadPopupOverlay.Dark" parent="ThemeOverlay.Material3.Dark">
+        <item name="popupMenuStyle">@style/DpadPopupMenu.Dark</item>
+        <item name="android:popupMenuStyle">@style/DpadPopupMenu.Dark</item>
+        <item name="android:textColorPrimary">@color/theme_dark_text_color</item>
+        <item name="android:textColor">@color/theme_dark_text_color</item>
+    </style>
+
+    <style name="DpadPopupMenu.Dark" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/top_popup_menu_bg_dark</item>
+        <item name="android:popupElevation">@dimen/popup_menu_elevation</item>
+    </style>
+
+    <style name="DpadTopBarTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/dpad_title_text_size</item>
+    </style>
+
+    <style name="DpadDetailRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/dpad_detail_row_height</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">@dimen/normal_margin</item>
+        <item name="android:paddingEnd">@dimen/normal_margin</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <style name="DpadDetailRowIcon">
+        <item name="android:layout_width">@dimen/dpad_detail_icon_size</item>
+        <item name="android:layout_height">@dimen/dpad_detail_icon_size</item>
+        <item name="android:layout_marginEnd">@dimen/normal_margin</item>
+        <item name="android:focusable">false</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <style name="DpadDetailRowText">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textSize">@dimen/dpad_detail_text_size</item>
+    </style>
+
+    <style name="DpadToolbarButton">
+        <item name="android:layout_width">@dimen/dpad_toolbar_button_width</item>
+        <item name="android:layout_height">@dimen/dpad_toolbar_height</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">false</item>
+    </style>
+
+    <!-- the scroll position indicator on the right (fast scroller's handle): a thin 4dp line instead of 10dp -->
+    <dimen name="default_handle_width">10dp</dimen>
+    <dimen name="default_handle_left_padding">4dp</dimen>
+    <dimen name="default_handle_right_padding">2dp</dimen>
+</resources>

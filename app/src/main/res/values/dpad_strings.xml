@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- settings -->
+    <string name="dpad_pick_color">Color</string>
+    <string name="dpad_pick_shade">Shade</string>
+    <string name="dpad_touch_input">Allow touch input</string>
+    <string name="dpad_save">Save</string>
+    <!-- start screen and month -->
+    <string name="dpad_no_events_day">No events</string>
+    <string name="dpad_more_events">+ %d more</string>
+    <string name="dpad_show_month">Month</string>
+    <string name="dpad_show_list">Event list</string>
+    <string name="dpad_holidays">Holidays</string>
+    <!-- the calendar made on a phone without any (stored on the phone only) -->
+    <string name="dpad_phone_calendar">Phone</string>
+    <string name="dpad_sync_calendars">Sync calendars</string>
+    <string name="dpad_shown_calendars">Shown calendars</string>
+    <!-- event -->
+    <string name="dpad_event_reminders">Reminders</string>
+    <string name="dpad_no_reminder">No reminder</string>
+    <string name="dpad_more_options">More options</string>
+    <string name="dpad_event_not_found">The event doesn\'t exist any more</string>
+    <!-- about -->
+    <string name="dpad_about_app_name" translatable="false">DumberKit: Calendar</string>
+    <string name="dpad_about_version">Version %s</string>
+    <string name="dpad_about_shortcuts">Keypad shortcuts</string>
+    <string name="dpad_about_license_title">License</string>
+    <string name="dpad_about_license">Free and open source software under the GNU General Public License v3.0. No ads, no tracking.</string>
+    <string name="dpad_about_description">A calendar for keypad phones like the Qin F21, Dumber Mini or Doov R77 Pro. It shows the phone\'s calendars and saves new events into them, everything works with the D-pad and the keypad, no touchscreen needed.</string>
+    <string name="dpad_key_ok" translatable="false">OK</string>
+    <string name="dpad_key_up_down" translatable="false">↑ / ↓</string>
+    <string name="dpad_key_arrows" translatable="false">← / → / ↑ / ↓</string>
+    <string name="dpad_key_star" translatable="false">*</string>
+    <string name="dpad_key_pound" translatable="false">#</string>
+    <string name="dpad_key_menu" translatable="false">Menu</string>
+    <string name="dpad_key_back">Back</string>
+    <string name="dpad_key_ok_hold">Hold OK</string>
+    <string name="dpad_about_main">Upcoming events</string>
+    <string name="dpad_key_main_up_down">Move through the events, split by days; above the first one: the top bar (+ new event, month, search, menu)</string>
+    <string name="dpad_key_main_ok">Show the event; on + in the top bar: a new event today</string>
+    <string name="dpad_key_main_ok_hold">Edit, duplicate, share, delete</string>
+    <string name="dpad_key_main_star">Go to a date</string>
+    <string name="dpad_key_main_pound">Back to today</string>
+    <string name="dpad_key_main_menu">New event, month, go to a date, search, shown calendars, holidays, contact birthdays, settings, about</string>
+    <string name="dpad_key_main_back">Jump to the first event; Back again leaves the app</string>
+    <string name="dpad_about_month">Month</string>
+    <string name="dpad_key_month_arrows">Move the selected day (also into the next or previous month); its events are shown under the month</string>
+    <string name="dpad_key_month_ok">The day\'s events; + in its top bar adds one on that day</string>
+    <string name="dpad_key_month_back">Back to the upcoming events</string>
+    <string name="dpad_about_event">Event</string>
+    <string name="dpad_key_event_up_down">Scroll the event\'s details</string>
+    <string name="dpad_key_event_ok">Edit the event</string>
+    <string name="dpad_key_event_menu">Edit, duplicate, share, delete</string>
+    <string name="dpad_key_event_edit">While editing: ↑ / ↓ through the rows, OK changes the row (dates and times with the number keys), Save at the end</string>
+</resources>

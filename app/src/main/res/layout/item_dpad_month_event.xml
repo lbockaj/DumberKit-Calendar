@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- an event of the selected day under the month (not selectable): a dot in its color, the time and the title -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="@dimen/tiny_margin"
+    android:paddingBottom="@dimen/tiny_margin">
+
+    <ImageView
+        android:id="@+id/dpad_month_event_color"
+        android:layout_width="@dimen/dpad_month_event_dot_size"
+        android:layout_height="@dimen/dpad_month_event_dot_size"
+        android:layout_marginEnd="@dimen/medium_margin"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_circle_vector" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/dpad_month_event_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        tools:text="9:30  Dentist" />
+</LinearLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- an event for reading: its title in the top bar, the details under it (↑ / ↓ scroll), OK edits, Menu = actions -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/event_info_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- the status bar's height is added above the 40dp bar (edge to edge) -->
+    <LinearLayout
+        android:id="@+id/event_info_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dpad_toolbar_height"
+            android:gravity="center_vertical"
+            android:paddingStart="@dimen/dpad_toolbar_padding"
+            android:paddingEnd="@dimen/dpad_toolbar_padding">
+
+            <TextView
+                android:id="@+id/event_info_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingStart="@dimen/small_margin"
+                android:paddingEnd="@dimen/small_margin"
+                android:textSize="@dimen/dpad_title_text_size"
+                android:textStyle="bold"
+                tools:text="Dentist" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/event_info_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:focusable="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/event_info_holder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/activity_margin" />
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- settings -->
+    <string name="dpad_pick_color">Farba</string>
+    <string name="dpad_pick_shade">Odtieň</string>
+    <string name="dpad_touch_input">Povoliť dotykové ovládanie</string>
+    <string name="dpad_save">Uložiť</string>
+    <!-- start screen and month -->
+    <string name="dpad_no_events_day">Žiadne udalosti</string>
+    <string name="dpad_more_events">+ ďalšie: %d</string>
+    <string name="dpad_show_month">Mesiac</string>
+    <string name="dpad_show_list">Zoznam udalostí</string>
+    <string name="dpad_holidays">Sviatky</string>
+    <!-- the calendar made on a phone without any (stored on the phone only) -->
+    <string name="dpad_phone_calendar">Telefón</string>
+    <string name="dpad_sync_calendars">Synchronizovať kalendáre</string>
+    <string name="dpad_shown_calendars">Zobrazené kalendáre</string>
+    <!-- event -->
+    <string name="dpad_event_reminders">Pripomienky</string>
+    <string name="dpad_no_reminder">Bez pripomienky</string>
+    <string name="dpad_more_options">Ďalšie možnosti</string>
+    <string name="dpad_event_not_found">Udalosť už neexistuje</string>
+    <!-- about -->
+    <string name="dpad_about_version">Verzia %s</string>
+    <string name="dpad_about_shortcuts">Klávesové skratky</string>
+    <string name="dpad_about_license_title">Licencia</string>
+    <string name="dpad_about_license">Slobodný softvér s otvoreným zdrojovým kódom pod licenciou GNU General Public License v3.0. Bez reklám a sledovania.</string>
+    <string name="dpad_about_description">Kalendár pre tlačidlové telefóny ako Qin F21, Dumber Mini či Doov R77 Pro. Zobrazuje kalendáre telefónu a nové udalosti ukladá do nich, všetko sa ovláda smerovými tlačidlami a klávesnicou, bez dotykovej obrazovky.</string>
+    <string name="dpad_key_back">Späť</string>
+    <string name="dpad_key_ok_hold">Podržať OK</string>
+    <string name="dpad_about_main">Nadchádzajúce udalosti</string>
+    <string name="dpad_key_main_up_down">Pohyb po udalostiach rozdelených podľa dní; nad prvou: horná lišta (+ nová udalosť, mesiac, hľadanie, menu)</string>
+    <string name="dpad_key_main_ok">Zobraziť udalosť; na + v hornej lište: nová udalosť na dnes</string>
+    <string name="dpad_key_main_ok_hold">Upraviť, duplikovať, zdieľať, vymazať</string>
+    <string name="dpad_key_main_star">Prejsť na dátum</string>
+    <string name="dpad_key_main_pound">Späť na dnešok</string>
+    <string name="dpad_key_main_menu">Nová udalosť, mesiac, prejsť na dátum, hľadať, zobrazené kalendáre, sviatky, narodeniny kontaktov, nastavenia, o aplikácii</string>
+    <string name="dpad_key_main_back">Skok na prvú udalosť; ďalšie Späť aplikáciu zatvorí</string>
+    <string name="dpad_about_month">Mesiac</string>
+    <string name="dpad_key_month_arrows">Posun vybraného dňa (aj do ďalšieho či predchádzajúceho mesiaca); pod mesiacom sú udalosti dňa</string>
+    <string name="dpad_key_month_ok">Udalosti dňa; + v jeho hornej lište pridá udalosť na ten deň</string>
+    <string name="dpad_key_month_back">Späť na nadchádzajúce udalosti</string>
+    <string name="dpad_about_event">Udalosť</string>
+    <string name="dpad_key_event_up_down">Posun v podrobnostiach udalosti</string>
+    <string name="dpad_key_event_ok">Upraviť udalosť</string>
+    <string name="dpad_key_event_menu">Upraviť, duplikovať, zdieľať, vymazať</string>
+    <string name="dpad_key_event_edit">Pri úprave: ↑ / ↓ po riadkoch, OK zmení riadok (dátumy a časy číselnými klávesmi), na konci Uložiť</string>
+</resources>
